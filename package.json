@@ -1,0 +1,16 @@
+{
+  "name": "folder-snapshot-diff",
+  "version": "0.1.0",
+  "description": "Compare directory metadata snapshots to identify additions, removals, modifications, and unique-content renames.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node cli.mjs"
+  },
+  "exports": "./index.mjs"
+}
