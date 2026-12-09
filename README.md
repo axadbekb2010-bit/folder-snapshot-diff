@@ -59,8 +59,25 @@ Sorted added, removed, modified, and renamed lists. Rename detection requires a 
 ## Library
 
 ```js
-import { run } from './index.mjs';
-const result = await run({"before":[{"path":"a","size":0,"sha256":"0000000000000000000000000000000000000000000000000000000000000000"}],"after":[{"path":"b","size":0,"sha256":"0000000000000000000000000000000000000000000000000000000000000000"}]});
+import { run } from "./index.mjs";
+const result = await run({
+  before: [
+    {
+      path: "a",
+      size: 0,
+      sha256:
+        "0000000000000000000000000000000000000000000000000000000000000000",
+    },
+  ],
+  after: [
+    {
+      path: "b",
+      size: 0,
+      sha256:
+        "0000000000000000000000000000000000000000000000000000000000000000",
+    },
+  ],
+});
 ```
 
 The CLI accepts a UTF-8 JSON file path as its only argument, or reads JSON from standard input. It writes JSON to stdout. Invalid input produces an error on stderr and exit code 1. It does not modify input files.
